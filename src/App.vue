@@ -59,7 +59,7 @@ provide('totalTax', totalTax)
 </script>
 
 <template>
-  <div class="container basket">
+  <div class="container">
     <BasketTable
       :basket="basket"
       @remove="removeItem"

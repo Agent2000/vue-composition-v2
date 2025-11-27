@@ -15,3 +15,13 @@ const totalPrice = inject('totalPrice')
     </div>
   </td>
 </template>
+
+<style scoped>
+.basket-table__summary {
+  text-align: right;
+}
+
+.basket-table__total {
+  font-size: 1.4rem;
+}
+</style>

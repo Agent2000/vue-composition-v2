@@ -22,7 +22,13 @@ defineProps({
     </thead>
     <tbody class="basket-table__body">
       <tr v-for="(item, index) in basket" :key="item.id">
-        <BasketTableItem :item="item" :index="index" @remove="$emit('remove', index)" @increase="$emit('increase', item)" @decrease="$emit('decrease', item)" />
+        <BasketTableItem
+          :item="item"
+          :index="index"
+          @remove="$emit('remove', index)"
+          @increase="$emit('increase', item)"
+          @decrease="$emit('decrease', item)"
+        />
       </tr>
       <tr v-if="basket.length === 0">
         <td colspan="5">
@@ -36,3 +42,47 @@ defineProps({
     </tbody>
   </table>
 </template>
+
+<style>
+.basket-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.basket-table__header {
+  background-color: #3c4242;
+  color: #fff;
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+.basket-table__header th {
+  padding: 2rem 1rem;
+  font-weight: 400;
+  text-align: center;
+  border: 0;
+}
+
+.basket-table__header th:first-child {
+  text-align: left;
+  padding-left: 5rem;
+}
+
+.basket-table__header th:last-child {
+  padding-right: 5rem;
+}
+
+.basket-table__empty {
+  text-align: center;
+  color: #a7a7a7;
+}
+
+.basket-table__body td:first-child {
+  text-align: left;
+  padding-left: 5rem;
+}
+
+.basket-table__body td:last-child {
+  padding-right: 5rem;
+}
+</style>

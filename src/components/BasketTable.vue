@@ -7,6 +7,7 @@ defineProps({
     required: true,
   },
 })
+defineEmits(['remove', 'increase', 'decrease'])
 </script>
 
 <template>

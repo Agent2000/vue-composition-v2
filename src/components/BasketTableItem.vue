@@ -9,6 +9,8 @@ defineProps({
     required: true,
   },
 })
+
+defineEmits(['remove', 'increase', 'decrease'])
 </script>
 
 <template>
@@ -65,7 +67,6 @@ defineProps({
   padding: 3rem 2rem;
   text-align: center;
 }
-
 
 .basket-item {
   display: flex;
